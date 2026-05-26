@@ -1,0 +1,14 @@
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\obj\Debug\net8.0\metodosdotnet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\obj\Debug\net8.0\metodosdotnet.AssemblyInfoInputs.cache
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\obj\Debug\net8.0\metodosdotnet.AssemblyInfo.cs
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\obj\Debug\net8.0\metodosdotnet.csproj.CoreCompileInputs.cache
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\bin\Debug\net8.0\metodosdotnet.exe
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\bin\Debug\net8.0\metodosdotnet.deps.json
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\bin\Debug\net8.0\metodosdotnet.runtimeconfig.json
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\bin\Debug\net8.0\metodosdotnet.dll
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\bin\Debug\net8.0\metodosdotnet.pdb
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\obj\Debug\net8.0\metodosdotnet.dll
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\obj\Debug\net8.0\refint\metodosdotnet.dll
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\obj\Debug\net8.0\metodosdotnet.pdb
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\obj\Debug\net8.0\metodosdotnet.genruntimeconfig.cache
+C:\Users\17683635448\Documents\25 de Maio\metodosdotnet\obj\Debug\net8.0\ref\metodosdotnet.dll
